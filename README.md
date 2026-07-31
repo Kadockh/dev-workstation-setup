@@ -45,6 +45,11 @@ Execute o comando abaixo no PowerShell como Administrador:
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 ```
 
+Abre o PowerShell como administrador e roda:
+
+powershell
+wsl --install -d Ubuntu-22.04
+
 ### Passo 3: Reiniciar o Sistema
 
 **⚠️ Importante**: Reinicie o computador para concluir a instalação dos recursos.
